@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growing-dendrites"
+version = "1.0.0"
+description = "A dendritic network that grows its own wiring by greedy least squares"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Emmanouil Lantzourakis" }]
+dependencies = ["numpy", "torch", "torchvision", "kymatio", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["growing_dendrites"]
