@@ -42,7 +42,9 @@ How to read these numbers:
 
 **Growth as least squares.** While the network grows, its synapses keep their random weights and only the linear readout is fitted,
 
-$$\min_W \; \lVert HW - Y \rVert_F^2 + \lambda \lVert W \rVert_F^2$$
+```math
+\min_W \ \lVert HW - Y \rVert_F^2 + \lambda \lVert W \rVert_F^2
+```
 
 where $H$ holds the output of every neuron for every image and $Y$ the labels. This problem has an exact solution, so the value of a change is exact too. It is the drop of the error divided by the number of new parameters. Each step scores up to 77 random candidates and keeps the best.
 
