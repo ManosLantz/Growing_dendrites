@@ -25,6 +25,8 @@ Does the wiring matter, or only the number of parts? The control repeats the sam
 | **Grown** | **9.9k** | **65.7%** |
 | Random | 9.9k | 54.4% |
 
+Training the weights closes part of this gap.
+
 ![The accuracies of the two tables as bars](figures/accuracy.png)
 
 How to read these numbers:
