@@ -1,0 +1,84 @@
+{
+ "dense": {
+  "params": 155530,
+  "ridge": 10000.0,
+  "least_squares": {
+   "one_view": 0.6747,
+   "ten_views": 0.6937
+  },
+  "trained": [
+   {
+    "seed": 1,
+    "best_epoch": 0,
+    "holdout": 0.67625,
+    "test": {
+     "one_view": 0.6747,
+     "ten_views": 0.6941
+    }
+   },
+   {
+    "seed": 2,
+    "best_epoch": 0,
+    "holdout": 0.67625,
+    "test": {
+     "one_view": 0.6747,
+     "ten_views": 0.6941
+    }
+   },
+   {
+    "seed": 3,
+    "best_epoch": 0,
+    "holdout": 0.67625,
+    "test": {
+     "one_view": 0.6747,
+     "ten_views": 0.6941
+    }
+   }
+  ],
+  "mean": {
+   "one_view": 0.6747,
+   "ten_views": 0.6941
+  }
+ },
+ "selected": {
+  "params": 9935,
+  "ridge": 10000.0,
+  "least_squares": {
+   "one_view": 0.6705,
+   "ten_views": 0.6846
+  },
+  "trained": [
+   {
+    "seed": 1,
+    "best_epoch": 91,
+    "holdout": 0.70125,
+    "test": {
+     "one_view": 0.6927,
+     "ten_views": 0.7141
+    }
+   },
+   {
+    "seed": 2,
+    "best_epoch": 85,
+    "holdout": 0.701,
+    "test": {
+     "one_view": 0.6903,
+     "ten_views": 0.7116
+    }
+   },
+   {
+    "seed": 3,
+    "best_epoch": 74,
+    "holdout": 0.703,
+    "test": {
+     "one_view": 0.6947,
+     "ten_views": 0.7132
+    }
+   }
+  ],
+  "mean": {
+   "one_view": 0.6925666666666667,
+   "ten_views": 0.7129666666666666
+  }
+ }
+}

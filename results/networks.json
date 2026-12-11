@@ -1,0 +1,143 @@
+{
+ "finetuned": {
+  "mean": {
+   "one_view": 0.7011,
+   "ten_views": 0.7307333333333333
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "params": 9938,
+    "somata": 280,
+    "dendrites": 712,
+    "synapses": 6426,
+    "soma_to_soma": 493,
+    "layers": 10,
+    "test": {
+     "one_view": 0.7028,
+     "ten_views": 0.7313
+    }
+   },
+   {
+    "seed": 2,
+    "params": 9875,
+    "somata": 279,
+    "dendrites": 699,
+    "synapses": 6386,
+    "soma_to_soma": 577,
+    "layers": 10,
+    "test": {
+     "one_view": 0.6965,
+     "ten_views": 0.7281
+    }
+   },
+   {
+    "seed": 3,
+    "params": 9991,
+    "somata": 287,
+    "dendrites": 706,
+    "synapses": 6415,
+    "soma_to_soma": 678,
+    "layers": 11,
+    "test": {
+     "one_view": 0.704,
+     "ten_views": 0.7328
+    }
+   }
+  ]
+ },
+ "grown": {
+  "mean": {
+   "one_view": 0.6574333333333332,
+   "ten_views": 0.6828333333333334
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "params": 9938,
+    "somata": 280,
+    "dendrites": 712,
+    "synapses": 6426,
+    "soma_to_soma": 493,
+    "layers": 10,
+    "test": {
+     "one_view": 0.6562,
+     "ten_views": 0.684
+    }
+   },
+   {
+    "seed": 2,
+    "params": 9875,
+    "somata": 279,
+    "dendrites": 699,
+    "synapses": 6386,
+    "soma_to_soma": 577,
+    "layers": 10,
+    "test": {
+     "one_view": 0.6596,
+     "ten_views": 0.682
+    }
+   },
+   {
+    "seed": 3,
+    "params": 9991,
+    "somata": 287,
+    "dendrites": 706,
+    "synapses": 6415,
+    "soma_to_soma": 678,
+    "layers": 11,
+    "test": {
+     "one_view": 0.6565,
+     "ten_views": 0.6825
+    }
+   }
+  ]
+ },
+ "random": {
+  "mean": {
+   "one_view": 0.5436,
+   "ten_views": 0.5899
+  },
+  "runs": [
+   {
+    "seed": 1,
+    "params": 9946,
+    "somata": 280,
+    "dendrites": 714,
+    "synapses": 6432,
+    "soma_to_soma": 462,
+    "layers": 11,
+    "test": {
+     "one_view": 0.5399,
+     "ten_views": 0.5841
+    }
+   },
+   {
+    "seed": 2,
+    "params": 9914,
+    "somata": 280,
+    "dendrites": 706,
+    "synapses": 6408,
+    "soma_to_soma": 576,
+    "layers": 9,
+    "test": {
+     "one_view": 0.5432,
+     "ten_views": 0.5878
+    }
+   },
+   {
+    "seed": 3,
+    "params": 10037,
+    "somata": 289,
+    "dendrites": 712,
+    "synapses": 6435,
+    "soma_to_soma": 562,
+    "layers": 12,
+    "test": {
+     "one_view": 0.5477,
+     "ten_views": 0.5978
+    }
+   }
+  ]
+ }
+}

@@ -18,7 +18,7 @@ def logits(model, X):
 
 
 def accuracy(scores, labels):
-    return float((scores.argmax(1).cpu() == labels.cpu()).float().mean())
+    return float((scores.argmax(1).cpu() == labels.cpu()).double().mean())
 
 
 @torch.no_grad()

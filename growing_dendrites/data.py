@@ -2,7 +2,7 @@
 
 train     training images 0 to 19,999      growth, readouts and fine-tuning
 holdout   training images 20,000 to 23,999 choosing the epoch and the ridge strength
-test      the official 10,000 test images  reported numbers only
+test      the official 10,000 test images  reported accuracy
 """
 import numpy as np
 import torch
