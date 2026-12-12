@@ -69,7 +69,7 @@ python scripts/baselines.py             # the two linear models, GPU
 python scripts/figures.py
 ```
 
-CIFAR-10 downloads itself the first time. The networks of all three seeds, grown, random and trained, are in `results/networks` as plain JSON files with every synapse in them. The same seed grows exactly the same network again. Training on a GPU is not exactly repeatable, so a new run gives slightly different weights.
+CIFAR-10 downloads itself the first time. The networks of all three seeds, grown, random and trained, are in `results/networks` as plain JSON files with every synapse in them. The same seed grows exactly the same network again. Training on a GPU is not exactly repeatable, so a new run gives slightly different weights and accuracies.
 
 | Path | What is in it |
 |---|---|
