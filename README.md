@@ -86,4 +86,6 @@ CIFAR-10 downloads itself the first time. The networks of all three seeds, grown
 * J. Bruna, S. Mallat. [Invariant scattering convolution networks](https://doi.org/10.1109/TPAMI.2012.230). IEEE TPAMI 35(8), 2013. The wavelet features, computed with [Kymatio](https://www.kymat.io).
 * S. Chen, C. Cowan, P. Grant. [Orthogonal least squares learning algorithm for radial basis function networks](https://doi.org/10.1109/72.80341). IEEE Transactions on Neural Networks 2(2), 1991. The greedy selection behind the linear baseline.
 
+I wrote the code with help from [Claude Code](https://claude.com/claude-code), an AI coding assistant.
+
 MIT licence.
