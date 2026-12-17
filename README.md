@@ -80,11 +80,21 @@ CIFAR-10 downloads itself the first time. The networks of all three seeds, grown
 | `tests/` | the predicted gain equals the real one, the wiring rules hold, PyTorch equals NumPy |
 | `homework/` | the two course homeworks that led here, joint work with Spyros Anagnostopoulos |
 
+## A later check on Homework 2
+
+Homework 2 trains Homework 1's grown layer end to end. It finishes 3.5 points above random wiring and 2.8 above a uniform layer. After handing it in, we threw away every weight and drew new random ones before training, so only the wiring was kept. The grown wiring still won on every seed, by 1.7 points over random wiring and by 1.9 over the uniform layer (three seeds). So the wiring itself carries about half of the lead, and the weights the grower picked carry the rest.
+
+This matches the lottery ticket result (Frankle and Carbin, 2019): a sparse structure found by an algorithm trains best from its own starting weights. Pruning studies also find that a good structure keeps part of its value when trained from scratch (Liu et al., 2019). Before any training, Homework 1's large lead came mostly from picking synapses whose random weights happened to be useful. That is close to the supermask idea (Zhou et al., 2019; Ramanujan et al., 2020).
+
 ## References
 
 * S. Chavlis, P. Poirazi. [Dendrites endow artificial neural networks with accurate, robust and parameter-efficient learning](https://doi.org/10.1038/s41467-025-56297-9). Nature Communications 16, 943, 2025. The idea of a network with explicit dendrites.
 * J. Bruna, S. Mallat. [Invariant scattering convolution networks](https://doi.org/10.1109/TPAMI.2012.230). IEEE TPAMI 35(8), 2013. The wavelet features, computed with [Kymatio](https://www.kymat.io).
 * S. Chen, C. Cowan, P. Grant. [Orthogonal least squares learning algorithm for radial basis function networks](https://doi.org/10.1109/72.80341). IEEE Transactions on Neural Networks 2(2), 1991. The greedy selection behind the linear baseline.
+* J. Frankle, M. Carbin. [The lottery ticket hypothesis: finding sparse, trainable neural networks](https://arxiv.org/abs/1803.03635). ICLR, 2019.
+* Z. Liu, M. Sun, T. Zhou, G. Huang, T. Darrell. [Rethinking the value of network pruning](https://arxiv.org/abs/1810.05270). ICLR, 2019.
+* H. Zhou, J. Lan, R. Liu, J. Yosinski. [Deconstructing lottery tickets: zeros, signs, and the supermask](https://arxiv.org/abs/1905.01067). NeurIPS, 2019.
+* V. Ramanujan, M. Wortsman, A. Kembhavi, A. Farhadi, M. Rastegari. [What's hidden in a randomly weighted neural network?](https://doi.org/10.1109/CVPR42600.2020.01191) CVPR, 2020.
 
 I wrote the code with help from [Claude Code](https://claude.com/claude-code), an AI coding assistant.
 
